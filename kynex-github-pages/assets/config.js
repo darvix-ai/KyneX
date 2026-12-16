@@ -1,5 +1,5 @@
 window.KYNEX_CONFIG = {
-  telegramHandle: "davlukee",
+  telegramHandle: "aliyuux1",
 
   carouselDelay: 8000,
 
